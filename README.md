@@ -41,6 +41,19 @@ Open [Willowbrook](http://localhost:3000/) or the [lightweight map](http://local
 
 The server embeds the initial town state in the page. The map and controls work while 3D loads. The full view needs WebGL 2. After a graphics error or an 18-second timeout, the map remains interactive and offers a retry. The optional map link skips the 3D download entirely.
 
+## First-run checklist (offline)
+
+After installation, start the server and open the local address above. No API key is needed with **Autopilot** or **Stub**.
+
+| Check | What you should see |
+| --- | --- |
+| Load the town | Twenty fictional residents, eight residential buildings, a live clock and a resident activity feed. The map is interactive while the 3D scene loads. |
+| Inspect a person | Open **Residents → Maya Chen** to see her job, cash, food, rent and recent decisions. |
+| Resolve a day | Pause, choose **Autopilot** in Influence, then use **Skip to tomorrow**. The clock advances and the ledger and journal reflect the new day. |
+| Replay a small trial | In **Research → Experiments**, choose one seed, one profile and seven days. The completed trial exposes daily outcomes and JSON/CSV exports. |
+
+Use the full 3D view for an immersive walkthrough or the lightweight map for machines without WebGL 2. The screenshots below and above show the real application, not speculative GUI mockups. Resident outcomes are simulated; an individual run is not a prediction about a real community.
+
 ## Experiment lab
 
 **Research → Experiments** opens isolated trials alongside the live town. Start with Autopilot, seeds 1, 2, 3 and 21 days. The default batch runs 24 trials. Select multiple brains for experiment G. Compare one policy at a time when testing paid models. For a small smoke test pick one seed, one profile and seven days.
