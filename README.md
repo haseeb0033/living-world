@@ -1,5 +1,7 @@
 # Living World 2.0 · Willowbrook
 
+**[Run the live browser Autopilot experiment lab](https://haseeb0033.github.io/living-world/autopilot/)** — run a fresh isolated, deterministic simulation in browser WebAssembly; select policy, seed and horizon, then inspect daily results. No user credentials, model calls or shared server. Requires internet for initial public pinned engine/runtime downloads. The original full 3D town, persistence and optional model modes still require local setup. Browser tests matched the native control seed 1 (8 residents remaining, day 18) and combined seed 1 (20 remaining, day 21). No population forecasts or real-world validation implied.
+
 **Can twenty neighbors survive a food crisis?** Watch a 3D town trade, get sick, lose jobs and organize relief. Replay the same shocks with different rules and compare survival, hunger and wealth. Run entirely offline after setup, or connect DeepSeek, xAI Grok or Groq.
 
 [Quick start](#quick-start) · [Experiment guide](#experiment-lab) · [Model setup](#optional-llm-brain) · [Research and sound](#ai-research-and-town-sound)
